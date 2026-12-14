@@ -1,0 +1,2099 @@
+{
+ "source": "https://airtable.com/app8FVjcKLimBe4HK/shrVYhVtMF3PrBt9C",
+ "title": "Claribase Webinar - Grant Tracker",
+ "readOn": "2026-12-14",
+ "tables": [
+  {
+   "id": "tblguqFDjz3EtTzah",
+   "name": "Funders",
+   "primaryFieldId": "fldOY0HytkDuMvNiK",
+   "fields": [
+    {
+     "id": "fldOY0HytkDuMvNiK",
+     "name": "Organization Name",
+     "type": "singleLineText",
+     "description": "The funder's name."
+    },
+    {
+     "id": "fld2N3z8UQcVM7kzU",
+     "name": "Funder Type",
+     "type": "singleSelect",
+     "description": "Government, foundation, and corporate funders behave very differently. This one field drives most of the differences in how you track them.",
+     "options": {
+      "choices": [
+       {
+        "id": "selq7TWanVrHAfZxe",
+        "name": "Government - Federal",
+        "color": "blue"
+       },
+       {
+        "id": "selFWRx0dlx3GdY2z",
+        "name": "Government - State",
+        "color": "cyan"
+       },
+       {
+        "id": "selx0jRrAFZPHB2nV",
+        "name": "Foundation",
+        "color": "green"
+       },
+       {
+        "id": "selv33oO9FiQYiHIK",
+        "name": "Corporate",
+        "color": "orange"
+       },
+       {
+        "id": "selyJUhJctyQJ5fbL",
+        "name": "Other",
+        "color": "gray"
+       }
+      ]
+     }
+    },
+    {
+     "id": "fldRhqNCjIalw0bZ1",
+     "name": "Website",
+     "type": "singleLineText",
+     "description": "The funder's main page."
+    },
+    {
+     "id": "fldEqUkEGazOZnj5B",
+     "name": "Notes",
+     "type": "multilineText",
+     "description": "Relationship history. When the person who knows the funder leaves, this is what stays."
+    },
+    {
+     "id": "fld0MwYtHLNkW0NYY",
+     "name": "Grants",
+     "type": "multipleRecordLinks",
+     "description": "Every funding opportunity this funder offers. One funder can run several programs that behave completely differently.",
+     "options": {
+      "linkedTableId": "tblrj2aql2uPi95J7",
+      "prefersSingleRecordLink": false,
+      "inverseLinkFieldId": "fldY0CzN1s5s4lPp5"
+     }
+    }
+   ],
+   "records": [
+    {
+     "id": "recOVZm0MddC0jIdh",
+     "cells": {
+      "fld0MwYtHLNkW0NYY": [
+       "rec7D8Z1Zfy2uConj"
+      ],
+      "fld2N3z8UQcVM7kzU": "Government - State",
+      "fldEqUkEGazOZnj5B": "Municipal funder (city government; logged as State/Provincial since the base has no local-government type)",
+      "fldOY0HytkDuMvNiK": "City of Paducah, Kentucky",
+      "fldRhqNCjIalw0bZ1": "https://paducahky.gov"
+     },
+     "airtable": {}
+    },
+    {
+     "id": "reck04AFNG2kIbvdn",
+     "cells": {
+      "fld0MwYtHLNkW0NYY": [
+       "recxWbKwfk39oic0y"
+      ],
+      "fld2N3z8UQcVM7kzU": "Government - State",
+      "fldEqUkEGazOZnj5B": "Municipal funder (city government; logged as State/Provincial since the base has no local-government type)",
+      "fldOY0HytkDuMvNiK": "City of Lakewood, Washington",
+      "fldRhqNCjIalw0bZ1": "https://cityoflakewood.us"
+     },
+     "airtable": {}
+    },
+    {
+     "id": "rec7U9mkpHWngKvpq",
+     "cells": {
+      "fld2N3z8UQcVM7kzU": "Foundation",
+      "fldEqUkEGazOZnj5B": "Community foundation",
+      "fldOY0HytkDuMvNiK": "Baltimore Community Foundation",
+      "fldRhqNCjIalw0bZ1": "https://www.bcf.org"
+     },
+     "airtable": {}
+    },
+    {
+     "id": "recR5tfWNRzDD7Gfm",
+     "cells": {
+      "fld0MwYtHLNkW0NYY": [
+       "recnGngnyFNZZuKjg"
+      ],
+      "fld2N3z8UQcVM7kzU": "Corporate",
+      "fldEqUkEGazOZnj5B": "Corporate giving program (Walmart Foundation)",
+      "fldOY0HytkDuMvNiK": "Walmart Foundation",
+      "fldRhqNCjIalw0bZ1": "https://walmart.org"
+     },
+     "airtable": {}
+    },
+    {
+     "id": "recsH6xiQnriFBYRw",
+     "cells": {
+      "fld0MwYtHLNkW0NYY": [
+       "rectX26sTUYPUHe2L"
+      ],
+      "fld2N3z8UQcVM7kzU": "Corporate",
+      "fldEqUkEGazOZnj5B": "Corporate giving program (State Farm)",
+      "fldOY0HytkDuMvNiK": "State Farm",
+      "fldRhqNCjIalw0bZ1": "https://www.neighborhoodassist.com"
+     },
+     "airtable": {}
+    },
+    {
+     "id": "reciUP6yQsrwm07Bj",
+     "cells": {
+      "fld0MwYtHLNkW0NYY": [
+       "recfK7FZAPqJuy2lP"
+      ],
+      "fld2N3z8UQcVM7kzU": "Government - Federal",
+      "fldEqUkEGazOZnj5B": "Federal funding (FEMA) distributed through local Emergency Food and Shelter Program boards administered by United Way",
+      "fldOY0HytkDuMvNiK": "FEMA Emergency Food and Shelter Program",
+      "fldRhqNCjIalw0bZ1": "https://efsp.unitedway.org"
+     },
+     "airtable": {}
+    },
+    {
+     "id": "rectpkkiafXpbD1PA",
+     "cells": {
+      "fld0MwYtHLNkW0NYY": [
+       "recBoLaPl0ClWnq23"
+      ],
+      "fld2N3z8UQcVM7kzU": "Other",
+      "fldEqUkEGazOZnj5B": "National nonprofit membership organization",
+      "fldOY0HytkDuMvNiK": "AARP",
+      "fldRhqNCjIalw0bZ1": "https://www.aarp.org/livable-communities/community-challenge/"
+     },
+     "airtable": {}
+    },
+    {
+     "id": "recsgczGBPD6RUgHh",
+     "cells": {
+      "fld0MwYtHLNkW0NYY": [
+       "recwshMzlGNnkaTDD"
+      ],
+      "fld2N3z8UQcVM7kzU": "Corporate",
+      "fldEqUkEGazOZnj5B": "Corporate giver",
+      "fldOY0HytkDuMvNiK": "The Home Depot Foundation",
+      "fldRhqNCjIalw0bZ1": "https://corporate.homedepot.com/grants/community-impact-grants"
+     },
+     "airtable": {}
+    },
+    {
+     "id": "recexHXpOg4IMrpkg",
+     "cells": {
+      "fld0MwYtHLNkW0NYY": [
+       "recI9AdrEoHzQJdLe"
+      ],
+      "fld2N3z8UQcVM7kzU": "Foundation",
+      "fldEqUkEGazOZnj5B": "Community foundation",
+      "fldOY0HytkDuMvNiK": "New Hampshire Charitable Foundation",
+      "fldRhqNCjIalw0bZ1": "https://www.nhcf.org/how-can-we-help-you/apply-for-a-grant/"
+     },
+     "airtable": {}
+    },
+    {
+     "id": "rech9jNmv8rCQFFN2",
+     "cells": {
+      "fld0MwYtHLNkW0NYY": [
+       "recMKqCg7pzt1rTcG"
+      ],
+      "fld2N3z8UQcVM7kzU": "Foundation",
+      "fldEqUkEGazOZnj5B": "Community foundation serving the 20-town Greater New Haven region",
+      "fldOY0HytkDuMvNiK": "Community Foundation for Greater New Haven",
+      "fldRhqNCjIalw0bZ1": "https://www.cfgnh.org/strengthening-nonprofits/grants-to-apply-for/responsive-grants"
+     },
+     "airtable": {}
+    },
+    {
+     "id": "reciQtErujnw1YAgn",
+     "cells": {
+      "fld0MwYtHLNkW0NYY": [
+       "recVLWKnQYnWHZWrV"
+      ],
+      "fld2N3z8UQcVM7kzU": "Government - State",
+      "fldEqUkEGazOZnj5B": "Local government funder",
+      "fldOY0HytkDuMvNiK": "County of Marin",
+      "fldRhqNCjIalw0bZ1": "https://www.marincounty.gov/departments/executive/funding-opportunities-nonprofits"
+     },
+     "airtable": {}
+    },
+    {
+     "id": "rec5tr1JLpFyEXvNL",
+     "cells": {
+      "fld0MwYtHLNkW0NYY": [
+       "rechWDHYg12C2vdA5",
+       "recCVV1hRkEVuVPJu"
+      ],
+      "fld2N3z8UQcVM7kzU": "Corporate",
+      "fldEqUkEGazOZnj5B": "would love to apply in the future",
+      "fldOY0HytkDuMvNiK": "Patagonia",
+      "fldRhqNCjIalw0bZ1": "https://www.patagonia.com/how-we-fund/"
+     },
+     "airtable": {}
+    }
+   ]
+  },
+  {
+   "id": "tblrj2aql2uPi95J7",
+   "name": "Grants",
+   "primaryFieldId": "fldveFL5PzINiEcZV",
+   "fields": [
+    {
+     "id": "fldveFL5PzINiEcZV",
+     "name": "Grant Name",
+     "type": "singleLineText",
+     "description": "The name of the funding program itself."
+    },
+    {
+     "id": "fld5nrkxW9QjNHZKQ",
+     "name": "Funder Page",
+     "type": "singleLineText",
+     "description": "Link straight to the government or corporate page for this opportunity."
+    },
+    {
+     "id": "fld7NmEvPBgBeBi5G",
+     "name": "Funding Type",
+     "type": "singleSelect",
+     "description": "What the money is allowed to be used for. The most important money distinction in grant work.",
+     "options": {
+      "choices": [
+       {
+        "id": "selBqnG5zgAuEfUmj",
+        "name": "General Operating",
+        "color": "green"
+       },
+       {
+        "id": "selt9XeT8Iu4xUSSH",
+        "name": "Program/Project",
+        "color": "blue"
+       },
+       {
+        "id": "sel6QHfYSMjZarE2j",
+        "name": "Capital",
+        "color": "purple"
+       },
+       {
+        "id": "selGoZrSKUOVBROHz",
+        "name": "Capacity-Building",
+        "color": "yellow"
+       }
+      ]
+     }
+    },
+    {
+     "id": "fldY0CzN1s5s4lPp5",
+     "name": "Funder",
+     "type": "multipleRecordLinks",
+     "description": "Which organization offers this grant.",
+     "options": {
+      "linkedTableId": "tblguqFDjz3EtTzah",
+      "prefersSingleRecordLink": true,
+      "inverseLinkFieldId": "fld0MwYtHLNkW0NYY"
+     }
+    },
+    {
+     "id": "fldir5o9oTxfXoQUv",
+     "name": "Grant Years",
+     "type": "multipleRecordLinks",
+     "description": "Every time you have applied to this grant. This is the field that makes renewals visible: same grant, one record per cycle, full history in one place.",
+     "options": {
+      "linkedTableId": "tbl12982MjqLldsci",
+      "prefersSingleRecordLink": false,
+      "inverseLinkFieldId": "fld0nXzbDG4GKCej9"
+     }
+    },
+    {
+     "id": "fldsO5CBKU4V7Eq86",
+     "name": "Eligibility Summary 🤖",
+     "type": "aiText",
+     "options": {
+      "prompt": "Read the web page at {fld5nrkxW9QjNHZKQ}. Summarize in 3-4 plain sentences who is eligible to apply for this grant: organization type, geography, and any restrictions. If the page doesn't state eligibility, say so."
+     }
+    },
+    {
+     "id": "fldDAWfwswFMwXQrK",
+     "name": "Are We Eligible? 🤖",
+     "type": "aiText",
+     "options": {
+      "prompt": "Read the web page at {fld5nrkxW9QjNHZKQ}. We are Rivermark, a community nonprofit running four programs: Youth Mentorship (mentoring and after-school drop-in for ages 12-18), Food Security (community pantry and weekly hot meal), Seniors Wellness (dining, wellness checks, transportation for 65+), and Newcomer Settlement (language, employment, and housing help for newly arrived families). Based on the eligibility criteria on the page, answer whether we appear eligible, in 2-3 sentences starting with Likely eligible, Possibly eligible, or Likely not eligible. Note which of our programs fit best."
+     }
+    },
+    {
+     "id": "fldMib3v6TAr5aCAN",
+     "name": "How to Apply 🤖",
+     "type": "aiText",
+     "options": {
+      "prompt": "Read the web page at {fld5nrkxW9QjNHZKQ}. List the steps to apply for this grant as a short numbered list. Include any portal, forms, or documents mentioned. If steps aren't stated, say so."
+     }
+    },
+    {
+     "id": "fldK0b1D5Tp43gxCo",
+     "name": "Deadline Found 🤖",
+     "type": "aiText",
+     "options": {
+      "prompt": "Read the web page at {fld5nrkxW9QjNHZKQ}. State the application deadline exactly as written on the page, plus any other key dates mentioned. If no deadline is listed, reply: No deadline found on page."
+     }
+    },
+    {
+     "id": "fldlXuv6bJvkTaH4K",
+     "name": "Fit Check 🤖",
+     "type": "aiText",
+     "options": {
+      "prompt": "Based on the eligibility criteria at {fld5nrkxW9QjNHZKQ}, and Rivermark's four programs (youth mentorship, food security, seniors wellness, newcomer settlement), reply with exactly one of: Strong fit, Possible fit, Weak fit, then one sentence why."
+     }
+    }
+   ],
+   "records": [
+    {
+     "id": "rec7D8Z1Zfy2uConj",
+     "cells": {
+      "fld5nrkxW9QjNHZKQ": "https://paducahky.gov/departments/finance/grant-aid-program",
+      "fld7NmEvPBgBeBi5G": "Program/Project",
+      "fldDAWfwswFMwXQrK": true,
+      "fldK0b1D5Tp43gxCo": "The application deadline is stated exactly as: \"the deadline for eligible nonprofit agencies within the Paducah city limits to submit an application to be considered for fiscal year 2026-2027 funding is July 31, 2026, at 4:30 p.m.\" Other key dates mentioned are:\n\n- June 26, 2026 - Grant-in-Aid program opens.\n- July 1, 2026 - Beginning of City of Paducah Fiscal Year 2026-2027\n- July 31, 2026 - Deadline to submit application at 4:30 p.m.\n- August 2026 - Review of applications and selection of awards. (tentative)\n- September 2026 - Announcement of winners and signing of contracts. (tentative)",
+      "fldMib3v6TAr5aCAN": true,
+      "fldY0CzN1s5s4lPp5": [
+       "recOVZm0MddC0jIdh"
+      ],
+      "fldir5o9oTxfXoQUv": [
+       "recHKu8NTLQxdxEAu",
+       "rechbzUW6BMOIUUpy",
+       "recznGojGbZAEmiTk"
+      ],
+      "fldlXuv6bJvkTaH4K": "Strong fit. Rivermark's programs (youth mentorship, food security, seniors wellness, newcomer settlement) directly benefit the quality of life for Paducah residents, which aligns with the grant's eligibility criteria for nonprofit agencies providing public benefit programs within the city.",
+      "fldsO5CBKU4V7Eq86": true,
+      "fldveFL5PzINiEcZV": "Grant-In-Aid Program"
+     },
+     "airtable": {}
+    },
+    {
+     "id": "recxWbKwfk39oic0y",
+     "cells": {
+      "fld5nrkxW9QjNHZKQ": "https://cityoflakewood.us/city-of-lakewood-2027-2028-human-services-grant-application/",
+      "fld7NmEvPBgBeBi5G": "Program/Project",
+      "fldDAWfwswFMwXQrK": true,
+      "fldK0b1D5Tp43gxCo": "Application deadline: \"August 14, 2026\"\n\nOther key dates:\n- Application Window: July 13 – August 14, 2026\n- Applicants workshop: July 27, 2026\n- Q&A deadline: August 3, 2026\n- Applicant Interviews: September 8 – September 10, 2026\n- Present 2027 HS recommendations: October 12, 2026\n- City Council approves funding recommendations and award notifications given: October 19, 2026\n- Contract development and signing: November & December 2026\n- Program start date: January 1, 2027\n\nSource: https://cityoflakewood.us/city-of-lakewood-2027-2028-human-services-grant-application/",
+      "fldMib3v6TAr5aCAN": true,
+      "fldY0CzN1s5s4lPp5": [
+       "reck04AFNG2kIbvdn"
+      ],
+      "fldir5o9oTxfXoQUv": [
+       "recXfIVs7n4uWiZ3V"
+      ],
+      "fldlXuv6bJvkTaH4K": null,
+      "fldsO5CBKU4V7Eq86": true,
+      "fldveFL5PzINiEcZV": "2027-2028 Human Services Grant"
+     },
+     "airtable": {}
+    },
+    {
+     "id": "recnGngnyFNZZuKjg",
+     "cells": {
+      "fld5nrkxW9QjNHZKQ": "https://walmart.org/how-we-give/local-community-grants",
+      "fld7NmEvPBgBeBi5G": "Program/Project",
+      "fldDAWfwswFMwXQrK": null,
+      "fldK0b1D5Tp43gxCo": null,
+      "fldMib3v6TAr5aCAN": null,
+      "fldY0CzN1s5s4lPp5": [
+       "recR5tfWNRzDD7Gfm"
+      ],
+      "fldir5o9oTxfXoQUv": [
+       "recyTkmIep25sYenv",
+       "recFQLXJgOZC3HK61"
+      ],
+      "fldlXuv6bJvkTaH4K": null,
+      "fldsO5CBKU4V7Eq86": null,
+      "fldveFL5PzINiEcZV": "Local Community Grants"
+     },
+     "airtable": {}
+    },
+    {
+     "id": "rectX26sTUYPUHe2L",
+     "cells": {
+      "fld5nrkxW9QjNHZKQ": "https://www.neighborhoodassist.com",
+      "fld7NmEvPBgBeBi5G": "Program/Project",
+      "fldDAWfwswFMwXQrK": null,
+      "fldK0b1D5Tp43gxCo": null,
+      "fldMib3v6TAr5aCAN": null,
+      "fldY0CzN1s5s4lPp5": [
+       "recsH6xiQnriFBYRw"
+      ],
+      "fldir5o9oTxfXoQUv": [
+       "recBnyPi50ZG9N3h3"
+      ],
+      "fldlXuv6bJvkTaH4K": null,
+      "fldsO5CBKU4V7Eq86": null,
+      "fldveFL5PzINiEcZV": "Neighborhood Assist"
+     },
+     "airtable": {}
+    },
+    {
+     "id": "recfK7FZAPqJuy2lP",
+     "cells": {
+      "fld5nrkxW9QjNHZKQ": "https://efsp.unitedway.org",
+      "fld7NmEvPBgBeBi5G": "Program/Project",
+      "fldDAWfwswFMwXQrK": null,
+      "fldK0b1D5Tp43gxCo": null,
+      "fldMib3v6TAr5aCAN": null,
+      "fldY0CzN1s5s4lPp5": [
+       "reciUP6yQsrwm07Bj"
+      ],
+      "fldir5o9oTxfXoQUv": [
+       "rec5eVvgHmO8yOKaF"
+      ],
+      "fldlXuv6bJvkTaH4K": null,
+      "fldsO5CBKU4V7Eq86": null,
+      "fldveFL5PzINiEcZV": "EFSP Local Board Award"
+     },
+     "airtable": {}
+    },
+    {
+     "id": "recBoLaPl0ClWnq23",
+     "cells": {
+      "fld5nrkxW9QjNHZKQ": "https://www.aarp.org/livable-communities/community-challenge/",
+      "fld7NmEvPBgBeBi5G": "Program/Project",
+      "fldDAWfwswFMwXQrK": null,
+      "fldK0b1D5Tp43gxCo": null,
+      "fldMib3v6TAr5aCAN": null,
+      "fldY0CzN1s5s4lPp5": [
+       "rectpkkiafXpbD1PA"
+      ],
+      "fldir5o9oTxfXoQUv": [
+       "recwvic5XpaNJciJ4"
+      ],
+      "fldlXuv6bJvkTaH4K": null,
+      "fldsO5CBKU4V7Eq86": null,
+      "fldveFL5PzINiEcZV": "Community Challenge"
+     },
+     "airtable": {}
+    },
+    {
+     "id": "recwshMzlGNnkaTDD",
+     "cells": {
+      "fld5nrkxW9QjNHZKQ": "https://corporate.homedepot.com/grants/community-impact-grants",
+      "fld7NmEvPBgBeBi5G": "Program/Project",
+      "fldDAWfwswFMwXQrK": null,
+      "fldK0b1D5Tp43gxCo": null,
+      "fldMib3v6TAr5aCAN": null,
+      "fldY0CzN1s5s4lPp5": [
+       "recsgczGBPD6RUgHh"
+      ],
+      "fldir5o9oTxfXoQUv": [
+       "recXhsgn6wPjTE435"
+      ],
+      "fldlXuv6bJvkTaH4K": null,
+      "fldsO5CBKU4V7Eq86": null,
+      "fldveFL5PzINiEcZV": "Community Impact Grants"
+     },
+     "airtable": {}
+    },
+    {
+     "id": "recI9AdrEoHzQJdLe",
+     "cells": {
+      "fld5nrkxW9QjNHZKQ": "https://www.nhcf.org/how-can-we-help-you/apply-for-a-grant/",
+      "fld7NmEvPBgBeBi5G": "General Operating",
+      "fldDAWfwswFMwXQrK": null,
+      "fldK0b1D5Tp43gxCo": null,
+      "fldMib3v6TAr5aCAN": null,
+      "fldY0CzN1s5s4lPp5": [
+       "recexHXpOg4IMrpkg"
+      ],
+      "fldir5o9oTxfXoQUv": [
+       "recX0bonmyA7vBapy"
+      ],
+      "fldlXuv6bJvkTaH4K": null,
+      "fldsO5CBKU4V7Eq86": null,
+      "fldveFL5PzINiEcZV": "Responsive Grants"
+     },
+     "airtable": {}
+    },
+    {
+     "id": "recMKqCg7pzt1rTcG",
+     "cells": {
+      "fld5nrkxW9QjNHZKQ": "https://www.cfgnh.org/strengthening-nonprofits/grants-to-apply-for/responsive-grants",
+      "fld7NmEvPBgBeBi5G": "General Operating",
+      "fldDAWfwswFMwXQrK": null,
+      "fldK0b1D5Tp43gxCo": null,
+      "fldMib3v6TAr5aCAN": null,
+      "fldY0CzN1s5s4lPp5": [
+       "rech9jNmv8rCQFFN2"
+      ],
+      "fldir5o9oTxfXoQUv": [
+       "recO8NboIvMnxtb7U"
+      ],
+      "fldlXuv6bJvkTaH4K": null,
+      "fldsO5CBKU4V7Eq86": null,
+      "fldveFL5PzINiEcZV": "Core Support Grants"
+     },
+     "airtable": {}
+    },
+    {
+     "id": "recVLWKnQYnWHZWrV",
+     "cells": {
+      "fld5nrkxW9QjNHZKQ": "https://www.marincounty.gov/departments/executive/funding-opportunities-nonprofits",
+      "fld7NmEvPBgBeBi5G": "Program/Project",
+      "fldDAWfwswFMwXQrK": null,
+      "fldK0b1D5Tp43gxCo": null,
+      "fldMib3v6TAr5aCAN": null,
+      "fldY0CzN1s5s4lPp5": [
+       "reciQtErujnw1YAgn"
+      ],
+      "fldir5o9oTxfXoQUv": [
+       "recMKEU7kvsIbSiQQ"
+      ],
+      "fldlXuv6bJvkTaH4K": null,
+      "fldsO5CBKU4V7Eq86": null,
+      "fldveFL5PzINiEcZV": "Community Grants Program"
+     },
+     "airtable": {}
+    },
+    {
+     "id": "rechWDHYg12C2vdA5",
+     "cells": {
+      "fld5nrkxW9QjNHZKQ": "https://www.patagonia.ca/how-we-fund/",
+      "fld7NmEvPBgBeBi5G": "General Operating",
+      "fldDAWfwswFMwXQrK": true,
+      "fldK0b1D5Tp43gxCo": "No deadline found on page.",
+      "fldMib3v6TAr5aCAN": true,
+      "fldY0CzN1s5s4lPp5": [
+       "rec5tr1JLpFyEXvNL"
+      ],
+      "fldir5o9oTxfXoQUv": [
+       "recIUOTvGyTdl5FTN"
+      ],
+      "fldlXuv6bJvkTaH4K": null,
+      "fldsO5CBKU4V7Eq86": true,
+      "fldveFL5PzINiEcZV": "Patagonia fund"
+     },
+     "airtable": {}
+    },
+    {
+     "id": "recCVV1hRkEVuVPJu",
+     "cells": {
+      "fld5nrkxW9QjNHZKQ": "https://www.patagonia.ca/how-we-fund/",
+      "fld7NmEvPBgBeBi5G": "Program/Project",
+      "fldDAWfwswFMwXQrK": true,
+      "fldK0b1D5Tp43gxCo": "No deadline found on page.",
+      "fldMib3v6TAr5aCAN": true,
+      "fldY0CzN1s5s4lPp5": [
+       "rec5tr1JLpFyEXvNL"
+      ],
+      "fldlXuv6bJvkTaH4K": null,
+      "fldsO5CBKU4V7Eq86": true,
+      "fldveFL5PzINiEcZV": "Patagonia grant"
+     },
+     "airtable": {}
+    }
+   ]
+  },
+  {
+   "id": "tbl12982MjqLldsci",
+   "name": "Grant Years",
+   "primaryFieldId": "fld24gONEE0oDPRCj",
+   "fields": [
+    {
+     "id": "fld24gONEE0oDPRCj",
+     "name": "Grant Year Name",
+     "type": "singleLineText",
+     "description": "The grant name plus the funding year, e.g. Youth Futures Grant 2026. Typed by hand on purpose: a formula primary would block creating new records by typing into link fields, which is exactly how you add records live from the interface."
+    },
+    {
+     "id": "fldEAUATVpxWo5dN0",
+     "name": "Stage",
+     "type": "singleSelect",
+     "description": "Where this application sits right now. Prospect through Renewal is the core lifecycle.",
+     "options": {
+      "choices": [
+       {
+        "id": "selL9qSIkT2CQrmJo",
+        "name": "Researching",
+        "color": "gray"
+       },
+       {
+        "id": "selRGBy2m5NdfVQAv",
+        "name": "Applied",
+        "color": "blue"
+       },
+       {
+        "id": "selRwQi6aA2u6J7H6",
+        "name": "Awarded",
+        "color": "green"
+       },
+       {
+        "id": "selmOI6I2d9YoplKV",
+        "name": "Reporting",
+        "color": "yellow"
+       },
+       {
+        "id": "selbv80RKyYKWXkpb",
+        "name": "Renewal",
+        "color": "purple"
+       },
+       {
+        "id": "selCoo30teSNb0kB9",
+        "name": "Declined",
+        "color": "red"
+       },
+       {
+        "id": "selGQodyZUopWedtA",
+        "name": "Closed",
+        "color": "grayMedium"
+       }
+      ]
+     }
+    },
+    {
+     "id": "fld7R1q4IDgrky5dj",
+     "name": "Funding Year",
+     "type": "singleLineText",
+     "description": "The year the money is for, which is the funder's own cycle label. NOT the year you applied: grant cycles routinely open the year before the money flows, so a 2027 grant can have an October 2026 deadline. Always one year, even on a multi-year award, where it marks the first funded year. The actual span lives in Award Start and Award End."
+    },
+    {
+     "id": "fldVCMBtP0kJCx68i",
+     "name": "Amount Requested",
+     "type": "number",
+     "description": "What you asked for."
+    },
+    {
+     "id": "fldxtcBGXROSG94Dj",
+     "name": "Amount Awarded",
+     "type": "number",
+     "description": "What you actually got. Blank until awarded."
+    },
+    {
+     "id": "fldWlrUB5qx6jRQbC",
+     "name": "Application Deadline",
+     "type": "date",
+     "description": "When the application is due."
+    },
+    {
+     "id": "fldE9K2padiNQJXe3",
+     "name": "Decision Date",
+     "type": "date",
+     "description": "When the funder told you yes or no."
+    },
+    {
+     "id": "fldafshxbGwLaI3JW",
+     "name": "Notes",
+     "type": "multilineText",
+     "description": "Free-text context on this application: what was submitted, when, and anything the next person would need to know."
+    },
+    {
+     "id": "fld0nXzbDG4GKCej9",
+     "name": "Grant",
+     "type": "multipleRecordLinks",
+     "description": "The opportunity this application is against. One Grant, many Grant Years.",
+     "options": {
+      "linkedTableId": "tblrj2aql2uPi95J7",
+      "prefersSingleRecordLink": true,
+      "inverseLinkFieldId": "fldir5o9oTxfXoQUv"
+     }
+    },
+    {
+     "id": "fldRaU2FPWFpm6e8H",
+     "name": "Programs",
+     "type": "multipleRecordLinks",
+     "description": "Which of your programs this grant can support. Some funders restrict their money to specific programs.",
+     "options": {
+      "linkedTableId": "tbl0VMOrxHWfj66zb",
+      "prefersSingleRecordLink": false,
+      "inverseLinkFieldId": "fldKpBejGN2XmCuHm"
+     }
+    },
+    {
+     "id": "fld9SE6BAbXq5T2f0",
+     "name": "Transactions",
+     "type": "multipleRecordLinks",
+     "description": "Every payment banked against this award. Compare the sum against Amount Awarded to see what the funder still owes you.",
+     "options": {
+      "linkedTableId": "tblo44yFrV8OkIXSN",
+      "prefersSingleRecordLink": false,
+      "inverseLinkFieldId": "fldIlK6s9u9ohl6Vx"
+     }
+    },
+    {
+     "id": "fldvBEfwKwRx9A259",
+     "name": "Reports",
+     "type": "multipleRecordLinks",
+     "description": "Reports owed on this award. Several is normal: a multi-year grant can owe a narrative and a financial every year plus a final.",
+     "options": {
+      "linkedTableId": "tblx8RU3ZuPbtXnzl",
+      "prefersSingleRecordLink": false,
+      "inverseLinkFieldId": "fldCoqNXkAWNZAYwK"
+     }
+    },
+    {
+     "id": "fldyQ92si9YtopxC4",
+     "name": "Total Received",
+     "type": "rollup",
+     "description": "Sum of every payment actually banked against this award.",
+     "options": {
+      "recordLinkFieldId": "fld9SE6BAbXq5T2f0",
+      "fieldIdInLinkedTable": "fldcFqXhOhfQLlNvU",
+      "aggregation": "SUM(values)",
+      "result": {
+       "type": "number"
+      }
+     }
+    },
+    {
+     "id": "fldK1XSLk3o1LC1bW",
+     "name": "Awarded Not Yet Received",
+     "type": "formula",
+     "description": "Amount Awarded minus Total Received. The gap between the number on the award letter and the money actually in the bank. On reimbursement grants this number is your cash flow risk.",
+     "options": {
+      "formula": "IF({fldxtcBGXROSG94Dj}, {fldxtcBGXROSG94Dj} - {fldyQ92si9YtopxC4})",
+      "result": {
+       "type": "number"
+      }
+     }
+    },
+    {
+     "id": "fld53stFrWKP4QsEW",
+     "name": "Open Reports",
+     "type": "rollup",
+     "description": "How many report obligations are still owed on this award. Zero means you are clear.",
+     "options": {
+      "recordLinkFieldId": "fldvBEfwKwRx9A259",
+      "fieldIdInLinkedTable": "fld9L5gzjys96f3Qp",
+      "aggregation": "SUM(values)",
+      "result": {
+       "type": "number"
+      }
+     }
+    },
+    {
+     "id": "fldCM8WfF84jI1nS6",
+     "name": "Next Report Due",
+     "type": "rollup",
+     "description": "The soonest deadline still owed on this award. Pulls only from reports that are genuinely open, so satisfied dates cannot mask a live one.",
+     "options": {
+      "recordLinkFieldId": "fldvBEfwKwRx9A259",
+      "fieldIdInLinkedTable": "fld8LXBY09pGkW0LA",
+      "aggregation": "MIN(values)",
+      "result": {
+       "type": "date"
+      }
+     }
+    },
+    {
+     "id": "fldRcgXXGxvyHePjk",
+     "name": "Days Until Deadline",
+     "type": "formula",
+     "description": "Countdown to an application deadline. Deliberately scoped to Prospect only: once you have applied, the deadline is behind you and the date that matters is the decision, not the submission. This is why the field is blank on everything you have already filed.",
+     "options": {
+      "formula": "IF(AND({fldWlrUB5qx6jRQbC}, {fldEAUATVpxWo5dN0} = 'Prospect'), DATETIME_DIFF({fldWlrUB5qx6jRQbC}, TODAY(), 'days'))",
+      "result": {
+       "type": "number"
+      }
+     }
+    },
+    {
+     "id": "fldi3ivtxvrAuOggr",
+     "name": "Award Start",
+     "type": "date",
+     "description": "First day the award money can be spent. The start of the period of performance."
+    },
+    {
+     "id": "fldAJnOpHmkeZMsrg",
+     "name": "Award End",
+     "type": "date",
+     "description": "Last day the award money can be spent. This is the date that makes Renewal a real stage instead of a guess: when it approaches, you either reapply or the funding stops."
+    },
+    {
+     "id": "fldoQ0L28TuAKO912",
+     "name": "Days Until Award Ends",
+     "type": "formula",
+     "description": "Countdown to the end of the funding period. This is the trigger for the Renewal stage: most funders want a renewal application months before the money stops, so a negative number here means the gap already happened.",
+     "options": {
+      "formula": "IF(AND({fldAJnOpHmkeZMsrg}, OR({fldEAUATVpxWo5dN0} = 'Awarded', {fldEAUATVpxWo5dN0} = 'Reporting', {fldEAUATVpxWo5dN0} = 'Renewal')), DATETIME_DIFF({fldAJnOpHmkeZMsrg}, TODAY(), 'days'))",
+      "result": {
+       "type": "number"
+      }
+     }
+    },
+    {
+     "id": "fldYq8NtPiFusOxpw",
+     "name": "Assignee",
+     "type": "singleSelect",
+     "description": "Who owns this application. Every grant needs exactly one name against it. In your own base you would likely make this a collaborator field so people can filter to their own work. It is a select here because Rivermark's staff are fictional.",
+     "options": {
+      "choices": [
+       {
+        "id": "selYEeFjuD7BdNHuE",
+        "name": "Dana Ruiz",
+        "color": "purple"
+       },
+       {
+        "id": "selmfm5pndPUmfTpw",
+        "name": "Priya Raman",
+        "color": "cyan"
+       },
+       {
+        "id": "sel9NvYGaBQXCWva0",
+        "name": "Tom Okafor",
+        "color": "orange"
+       },
+       {
+        "id": "selw8KkoeyffheFCQ",
+        "name": "Staff member 4",
+        "color": "green"
+       }
+      ]
+     }
+    },
+    {
+     "id": "fld7kwZsazLJD4StR",
+     "name": "Outcome",
+     "type": "formula",
+     "description": "Accepted or rejected, derived from Stage. This is deliberately a formula and not something you type. Stage already knows the answer: Declined means rejected, anything past Applied means accepted. Two hand-entered fields for one fact will eventually disagree, and then neither can be trusted.",
+     "options": {
+      "formula": "IF(OR({fldEAUATVpxWo5dN0} = 'Researching', {fldEAUATVpxWo5dN0} = 'Applied'), 'Pending', IF({fldEAUATVpxWo5dN0} = 'Declined', 'Rejected', IF({fldEAUATVpxWo5dN0}, 'Accepted')))",
+      "result": {
+       "type": "text"
+      }
+     }
+    },
+    {
+     "id": "fld3B4JmJsv1wb8f4",
+     "name": "Award Documents",
+     "type": "multipleAttachments",
+     "description": "The award letter and any funder documents for this application. This is where the reporting deadlines actually arrive: buried in a PDF that gets read once and then forgotten. Point an AI field at this to pull the dates out and turn them into real Report records."
+    },
+    {
+     "id": "fldSj9iqZ3Jq5jKut",
+     "name": "Funder",
+     "type": "multipleLookupValues",
+     "description": "The funder, pulled through the Grant link. Powers the money received by funder chart on the All Time Grants Received dashboard.",
+     "options": {
+      "recordLinkFieldId": "fld0nXzbDG4GKCej9",
+      "fieldIdInLinkedTable": "fldY0CzN1s5s4lPp5",
+      "result": {
+       "type": "foreignKey"
+      }
+     }
+    }
+   ],
+   "records": [
+    {
+     "id": "recHKu8NTLQxdxEAu",
+     "cells": {
+      "fld0nXzbDG4GKCej9": [
+       "rec7D8Z1Zfy2uConj"
+      ],
+      "fld24gONEE0oDPRCj": "Paducah Grant-In-Aid 2025",
+      "fld7R1q4IDgrky5dj": "2025",
+      "fld9SE6BAbXq5T2f0": [
+       "reccwKDfFTIZtr60N",
+       "rec6rKvZywOYIivKd"
+      ],
+      "fldAJnOpHmkeZMsrg": "2025-09-30",
+      "fldE9K2padiNQJXe3": "2024-09-10",
+      "fldEAUATVpxWo5dN0": "Closed",
+      "fldRaU2FPWFpm6e8H": [
+       "recvr0pAjFPbVTUgV",
+       "recf4K6VqAvYSVFy5"
+      ],
+      "fldVCMBtP0kJCx68i": 15000,
+      "fldWlrUB5qx6jRQbC": "2024-07-31",
+      "fldYq8NtPiFusOxpw": "Tom Okafor",
+      "fldi3ivtxvrAuOggr": "2024-10-01",
+      "fldvBEfwKwRx9A259": [
+       "recgDocCGN1GH4KoZ",
+       "recbVYqqlHO8SULlM"
+      ],
+      "fldxtcBGXROSG94Dj": 12000
+     },
+     "airtable": {
+      "fldyQ92si9YtopxC4": 12000,
+      "fldK1XSLk3o1LC1bW": 0,
+      "fld53stFrWKP4QsEW": 0,
+      "fld7kwZsazLJD4StR": "Accepted"
+     }
+    },
+    {
+     "id": "rechbzUW6BMOIUUpy",
+     "cells": {
+      "fld0nXzbDG4GKCej9": [
+       "rec7D8Z1Zfy2uConj"
+      ],
+      "fld24gONEE0oDPRCj": "Paducah Grant-In-Aid 2026",
+      "fld7R1q4IDgrky5dj": "2026",
+      "fld9SE6BAbXq5T2f0": [
+       "recTlz5lVfQYwYfml",
+       "recGfLgqq1hFNn6ER"
+      ],
+      "fldAJnOpHmkeZMsrg": "2026-09-30",
+      "fldE9K2padiNQJXe3": "2025-09-09",
+      "fldEAUATVpxWo5dN0": "Renewal",
+      "fldRaU2FPWFpm6e8H": [
+       "recvr0pAjFPbVTUgV",
+       "recf4K6VqAvYSVFy5"
+      ],
+      "fldVCMBtP0kJCx68i": 18000,
+      "fldWlrUB5qx6jRQbC": "2025-07-31",
+      "fldYq8NtPiFusOxpw": "Dana Ruiz",
+      "fldi3ivtxvrAuOggr": "2025-10-01",
+      "fldvBEfwKwRx9A259": [
+       "recgjvqI27v8xg2GO",
+       "recog0c8OwnfboBg2",
+       "recCTSZpimrWJDl3D"
+      ],
+      "fldxtcBGXROSG94Dj": 15000
+     },
+     "airtable": {
+      "fldyQ92si9YtopxC4": 11000,
+      "fldK1XSLk3o1LC1bW": 4000,
+      "fld53stFrWKP4QsEW": 2,
+      "fldCM8WfF84jI1nS6": "2026-07-01",
+      "fldoQ0L28TuAKO912": -75,
+      "fld7kwZsazLJD4StR": "Accepted"
+     }
+    },
+    {
+     "id": "recznGojGbZAEmiTk",
+     "cells": {
+      "fld0nXzbDG4GKCej9": [
+       "rec7D8Z1Zfy2uConj"
+      ],
+      "fld24gONEE0oDPRCj": "Paducah Grant-In-Aid 2027",
+      "fld7R1q4IDgrky5dj": "2027",
+      "fldEAUATVpxWo5dN0": "Applied",
+      "fldRaU2FPWFpm6e8H": [
+       "recvr0pAjFPbVTUgV",
+       "recf4K6VqAvYSVFy5"
+      ],
+      "fldVCMBtP0kJCx68i": 25000,
+      "fldWlrUB5qx6jRQbC": "2026-07-31",
+      "fldYq8NtPiFusOxpw": "Dana Ruiz"
+     },
+     "airtable": {
+      "fldyQ92si9YtopxC4": 0,
+      "fld53stFrWKP4QsEW": 0,
+      "fld7kwZsazLJD4StR": "Pending"
+     }
+    },
+    {
+     "id": "recXfIVs7n4uWiZ3V",
+     "cells": {
+      "fld0nXzbDG4GKCej9": [
+       "recxWbKwfk39oic0y"
+      ],
+      "fld24gONEE0oDPRCj": "Lakewood Human Services 2027",
+      "fld7R1q4IDgrky5dj": "2027",
+      "fldEAUATVpxWo5dN0": "Researching",
+      "fldRaU2FPWFpm6e8H": [
+       "rec4INxjzjIjCNnVr",
+       "recvr0pAjFPbVTUgV"
+      ],
+      "fldVCMBtP0kJCx68i": 30000,
+      "fldWlrUB5qx6jRQbC": "2026-08-14",
+      "fldYq8NtPiFusOxpw": "Priya Raman"
+     },
+     "airtable": {
+      "fldyQ92si9YtopxC4": 0,
+      "fld53stFrWKP4QsEW": 0,
+      "fld7kwZsazLJD4StR": "Pending"
+     }
+    },
+    {
+     "id": "recyTkmIep25sYenv",
+     "cells": {
+      "fld0nXzbDG4GKCej9": [
+       "recnGngnyFNZZuKjg"
+      ],
+      "fld24gONEE0oDPRCj": "Walmart Local Community 2025",
+      "fld7R1q4IDgrky5dj": "2025",
+      "fld9SE6BAbXq5T2f0": [
+       "recivHzuhfqURaBPB"
+      ],
+      "fldAJnOpHmkeZMsrg": "2025-12-31",
+      "fldE9K2padiNQJXe3": "2025-09-20",
+      "fldEAUATVpxWo5dN0": "Closed",
+      "fldRaU2FPWFpm6e8H": [
+       "recvr0pAjFPbVTUgV"
+      ],
+      "fldVCMBtP0kJCx68i": 5000,
+      "fldWlrUB5qx6jRQbC": "2025-08-15",
+      "fldYq8NtPiFusOxpw": "Priya Raman",
+      "fldi3ivtxvrAuOggr": "2025-10-01",
+      "fldvBEfwKwRx9A259": [
+       "rec3Y8xiZv3JgZvgE"
+      ],
+      "fldxtcBGXROSG94Dj": 5000
+     },
+     "airtable": {
+      "fldyQ92si9YtopxC4": 5000,
+      "fldK1XSLk3o1LC1bW": 0,
+      "fld53stFrWKP4QsEW": 0,
+      "fld7kwZsazLJD4StR": "Accepted"
+     }
+    },
+    {
+     "id": "recFQLXJgOZC3HK61",
+     "cells": {
+      "fld0nXzbDG4GKCej9": [
+       "recnGngnyFNZZuKjg"
+      ],
+      "fld24gONEE0oDPRCj": "Walmart Local Community 2026",
+      "fld7R1q4IDgrky5dj": "2026",
+      "fld9SE6BAbXq5T2f0": [
+       "recfzcjdfa4e3dxAn"
+      ],
+      "fldAJnOpHmkeZMsrg": "2026-12-31",
+      "fldE9K2padiNQJXe3": "2026-06-12",
+      "fldEAUATVpxWo5dN0": "Awarded",
+      "fldRaU2FPWFpm6e8H": [
+       "recvr0pAjFPbVTUgV"
+      ],
+      "fldVCMBtP0kJCx68i": 5000,
+      "fldWlrUB5qx6jRQbC": "2026-05-15",
+      "fldYq8NtPiFusOxpw": "Priya Raman",
+      "fldi3ivtxvrAuOggr": "2026-07-01",
+      "fldvBEfwKwRx9A259": [
+       "recPeSKAp7ISn3vhr"
+      ],
+      "fldxtcBGXROSG94Dj": 3500
+     },
+     "airtable": {
+      "fldyQ92si9YtopxC4": 3500,
+      "fldK1XSLk3o1LC1bW": 0,
+      "fld53stFrWKP4QsEW": 1,
+      "fldCM8WfF84jI1nS6": "2027-01-31",
+      "fldoQ0L28TuAKO912": 17,
+      "fld7kwZsazLJD4StR": "Accepted"
+     }
+    },
+    {
+     "id": "recBnyPi50ZG9N3h3",
+     "cells": {
+      "fld0nXzbDG4GKCej9": [
+       "rectX26sTUYPUHe2L"
+      ],
+      "fld24gONEE0oDPRCj": "State Farm Neighborhood Assist 2026",
+      "fld7R1q4IDgrky5dj": "2026",
+      "fldE9K2padiNQJXe3": "2026-04-15",
+      "fldEAUATVpxWo5dN0": "Declined",
+      "fldRaU2FPWFpm6e8H": [
+       "rec4INxjzjIjCNnVr"
+      ],
+      "fldVCMBtP0kJCx68i": 25000,
+      "fldWlrUB5qx6jRQbC": "2026-02-04",
+      "fldYq8NtPiFusOxpw": "Dana Ruiz"
+     },
+     "airtable": {
+      "fldyQ92si9YtopxC4": 0,
+      "fld53stFrWKP4QsEW": 0,
+      "fld7kwZsazLJD4StR": "Rejected"
+     }
+    },
+    {
+     "id": "rec5eVvgHmO8yOKaF",
+     "cells": {
+      "fld0nXzbDG4GKCej9": [
+       "recfK7FZAPqJuy2lP"
+      ],
+      "fld24gONEE0oDPRCj": "EFSP 2026",
+      "fld7R1q4IDgrky5dj": "2026",
+      "fldEAUATVpxWo5dN0": "Applied",
+      "fldRaU2FPWFpm6e8H": [
+       "recvr0pAjFPbVTUgV"
+      ],
+      "fldVCMBtP0kJCx68i": 12000,
+      "fldWlrUB5qx6jRQbC": "2026-06-30",
+      "fldYq8NtPiFusOxpw": "Tom Okafor"
+     },
+     "airtable": {
+      "fldyQ92si9YtopxC4": 0,
+      "fld53stFrWKP4QsEW": 0,
+      "fld7kwZsazLJD4StR": "Pending"
+     }
+    },
+    {
+     "id": "recwvic5XpaNJciJ4",
+     "cells": {
+      "fld0nXzbDG4GKCej9": [
+       "recBoLaPl0ClWnq23"
+      ],
+      "fld24gONEE0oDPRCj": "AARP Community Challenge 2026",
+      "fld7R1q4IDgrky5dj": "2026",
+      "fld9SE6BAbXq5T2f0": [
+       "recehj6MvPIb3cAuk"
+      ],
+      "fldAJnOpHmkeZMsrg": "2026-11-30",
+      "fldE9K2padiNQJXe3": "2026-06-16",
+      "fldEAUATVpxWo5dN0": "Reporting",
+      "fldRaU2FPWFpm6e8H": [
+       "recf4K6VqAvYSVFy5"
+      ],
+      "fldVCMBtP0kJCx68i": 18000,
+      "fldWlrUB5qx6jRQbC": "2026-03-04",
+      "fldYq8NtPiFusOxpw": "Priya Raman",
+      "fldi3ivtxvrAuOggr": "2026-06-16",
+      "fldvBEfwKwRx9A259": [
+       "recb0aREJc9zFLPxc",
+       "recIE1DHJlJeXNFe8"
+      ],
+      "fldxtcBGXROSG94Dj": 15000
+     },
+     "airtable": {
+      "fldyQ92si9YtopxC4": 7500,
+      "fldK1XSLk3o1LC1bW": 7500,
+      "fld53stFrWKP4QsEW": 2,
+      "fldCM8WfF84jI1nS6": "2026-07-30",
+      "fldoQ0L28TuAKO912": -14,
+      "fld7kwZsazLJD4StR": "Accepted"
+     }
+    },
+    {
+     "id": "recXhsgn6wPjTE435",
+     "cells": {
+      "fld0nXzbDG4GKCej9": [
+       "recwshMzlGNnkaTDD"
+      ],
+      "fld24gONEE0oDPRCj": "Home Depot Community Impact 2026",
+      "fld7R1q4IDgrky5dj": "2026",
+      "fld9SE6BAbXq5T2f0": [
+       "recACT7eGJyK8mYHB"
+      ],
+      "fldAJnOpHmkeZMsrg": "2026-12-31",
+      "fldE9K2padiNQJXe3": "2026-06-05",
+      "fldEAUATVpxWo5dN0": "Awarded",
+      "fldVCMBtP0kJCx68i": 5000,
+      "fldWlrUB5qx6jRQbC": "2026-04-30",
+      "fldYq8NtPiFusOxpw": "Tom Okafor",
+      "fldi3ivtxvrAuOggr": "2026-06-15",
+      "fldvBEfwKwRx9A259": [
+       "recQNOD0THVD7nuvs"
+      ],
+      "fldxtcBGXROSG94Dj": 5000
+     },
+     "airtable": {
+      "fldyQ92si9YtopxC4": 5000,
+      "fldK1XSLk3o1LC1bW": 0,
+      "fld53stFrWKP4QsEW": 1,
+      "fldCM8WfF84jI1nS6": "2027-01-31",
+      "fldoQ0L28TuAKO912": 17,
+      "fld7kwZsazLJD4StR": "Accepted"
+     }
+    },
+    {
+     "id": "recX0bonmyA7vBapy",
+     "cells": {
+      "fld0nXzbDG4GKCej9": [
+       "recI9AdrEoHzQJdLe"
+      ],
+      "fld24gONEE0oDPRCj": "NH Charitable Responsive 2025",
+      "fld7R1q4IDgrky5dj": "2025",
+      "fld9SE6BAbXq5T2f0": [
+       "recVKpUXV5S01eWyK"
+      ],
+      "fldAJnOpHmkeZMsrg": "2026-06-30",
+      "fldE9K2padiNQJXe3": "2025-09-15",
+      "fldEAUATVpxWo5dN0": "Closed",
+      "fldVCMBtP0kJCx68i": 10000,
+      "fldWlrUB5qx6jRQbC": "2025-07-15",
+      "fldYq8NtPiFusOxpw": "Priya Raman",
+      "fldi3ivtxvrAuOggr": "2025-10-01",
+      "fldvBEfwKwRx9A259": [
+       "rec8wqWri7eY24hav"
+      ],
+      "fldxtcBGXROSG94Dj": 10000
+     },
+     "airtable": {
+      "fldyQ92si9YtopxC4": 10000,
+      "fldK1XSLk3o1LC1bW": 0,
+      "fld53stFrWKP4QsEW": 0,
+      "fld7kwZsazLJD4StR": "Accepted"
+     }
+    },
+    {
+     "id": "recO8NboIvMnxtb7U",
+     "cells": {
+      "fld0nXzbDG4GKCej9": [
+       "recMKqCg7pzt1rTcG"
+      ],
+      "fld24gONEE0oDPRCj": "Greater New Haven Core Support 2026",
+      "fld7R1q4IDgrky5dj": "2026",
+      "fld9SE6BAbXq5T2f0": [
+       "rec9e5M7Wgh1sEf5w"
+      ],
+      "fldAJnOpHmkeZMsrg": "2027-06-30",
+      "fldE9K2padiNQJXe3": "2026-05-20",
+      "fldEAUATVpxWo5dN0": "Awarded",
+      "fldVCMBtP0kJCx68i": 20000,
+      "fldWlrUB5qx6jRQbC": "2026-03-31",
+      "fldYq8NtPiFusOxpw": "Priya Raman",
+      "fldi3ivtxvrAuOggr": "2026-07-01",
+      "fldvBEfwKwRx9A259": [
+       "recbK0flh9rtWP3zv",
+       "recoJzvx8OsxiUmK1"
+      ],
+      "fldxtcBGXROSG94Dj": 15000
+     },
+     "airtable": {
+      "fldyQ92si9YtopxC4": 7500,
+      "fldK1XSLk3o1LC1bW": 7500,
+      "fld53stFrWKP4QsEW": 2,
+      "fldCM8WfF84jI1nS6": "2026-10-30",
+      "fldoQ0L28TuAKO912": 198,
+      "fld7kwZsazLJD4StR": "Accepted"
+     }
+    },
+    {
+     "id": "recMKEU7kvsIbSiQQ",
+     "cells": {
+      "fld0nXzbDG4GKCej9": [
+       "recVLWKnQYnWHZWrV"
+      ],
+      "fld24gONEE0oDPRCj": "Marin Community Grants 2025",
+      "fld7R1q4IDgrky5dj": "2025",
+      "fld9SE6BAbXq5T2f0": [
+       "recNev9xLD6UPSRPp"
+      ],
+      "fldAJnOpHmkeZMsrg": "2026-06-30",
+      "fldE9K2padiNQJXe3": "2025-08-20",
+      "fldEAUATVpxWo5dN0": "Closed",
+      "fldVCMBtP0kJCx68i": 10000,
+      "fldWlrUB5qx6jRQbC": "2025-06-30",
+      "fldYq8NtPiFusOxpw": "Dana Ruiz",
+      "fldi3ivtxvrAuOggr": "2025-09-01",
+      "fldvBEfwKwRx9A259": [
+       "reckmW9gXWHWMQOob"
+      ],
+      "fldxtcBGXROSG94Dj": 8000
+     },
+     "airtable": {
+      "fldyQ92si9YtopxC4": 8000,
+      "fldK1XSLk3o1LC1bW": 0,
+      "fld53stFrWKP4QsEW": 0,
+      "fld7kwZsazLJD4StR": "Accepted"
+     }
+    },
+    {
+     "id": "recIUOTvGyTdl5FTN",
+     "cells": {
+      "fld0nXzbDG4GKCej9": [
+       "rechWDHYg12C2vdA5"
+      ],
+      "fld24gONEE0oDPRCj": "Patagonia Grant 2026",
+      "fldEAUATVpxWo5dN0": "Researching",
+      "fldWlrUB5qx6jRQbC": "2026-09-30",
+      "fldYq8NtPiFusOxpw": "Dana Ruiz"
+     },
+     "airtable": {
+      "fldyQ92si9YtopxC4": 0,
+      "fld53stFrWKP4QsEW": 0,
+      "fld7kwZsazLJD4StR": "Pending"
+     }
+    },
+    {
+     "id": "recjKiMSfcOoF6tUV",
+     "cells": {
+      "fldEAUATVpxWo5dN0": "Researching"
+     },
+     "airtable": {
+      "fldyQ92si9YtopxC4": 0,
+      "fld53stFrWKP4QsEW": 0,
+      "fld7kwZsazLJD4StR": "Pending"
+     }
+    }
+   ]
+  },
+  {
+   "id": "tbl0VMOrxHWfj66zb",
+   "name": "Programs",
+   "primaryFieldId": "fldGeh5raMldjiOp4",
+   "fields": [
+    {
+     "id": "fldGeh5raMldjiOp4",
+     "name": "Program Name",
+     "type": "singleLineText",
+     "description": "The name of your program. These are your own programs, not the funder's."
+    },
+    {
+     "id": "fldZYBsaxcjJ4AGwT",
+     "name": "Description",
+     "type": "multilineText",
+     "description": "What the program does and roughly who it serves. Useful raw material when a proposal asks you to describe it."
+    },
+    {
+     "id": "fldKpBejGN2XmCuHm",
+     "name": "Grant Years",
+     "type": "multipleRecordLinks",
+     "description": "Awards this program is eligible to be funded by. Unrestricted money links to every program; restricted money links only to what the funder will pay for.",
+     "options": {
+      "linkedTableId": "tbl12982MjqLldsci",
+      "prefersSingleRecordLink": false,
+      "inverseLinkFieldId": "fldRaU2FPWFpm6e8H"
+     }
+    }
+   ],
+   "records": [
+    {
+     "id": "rec4INxjzjIjCNnVr",
+     "cells": {
+      "fldGeh5raMldjiOp4": "Youth Mentorship",
+      "fldKpBejGN2XmCuHm": [
+       "recXfIVs7n4uWiZ3V",
+       "recBnyPi50ZG9N3h3"
+      ]
+     },
+     "airtable": {}
+    },
+    {
+     "id": "recvr0pAjFPbVTUgV",
+     "cells": {
+      "fldGeh5raMldjiOp4": "Food Security",
+      "fldKpBejGN2XmCuHm": [
+       "recHKu8NTLQxdxEAu",
+       "rechbzUW6BMOIUUpy",
+       "recznGojGbZAEmiTk",
+       "recXfIVs7n4uWiZ3V",
+       "recyTkmIep25sYenv",
+       "recFQLXJgOZC3HK61",
+       "rec5eVvgHmO8yOKaF"
+      ]
+     },
+     "airtable": {}
+    },
+    {
+     "id": "rec1NLeZMLPAlEeS8",
+     "cells": {
+      "fldGeh5raMldjiOp4": "Newcomer Settlement"
+     },
+     "airtable": {}
+    },
+    {
+     "id": "recf4K6VqAvYSVFy5",
+     "cells": {
+      "fldGeh5raMldjiOp4": "Seniors Wellness",
+      "fldKpBejGN2XmCuHm": [
+       "recHKu8NTLQxdxEAu",
+       "rechbzUW6BMOIUUpy",
+       "recznGojGbZAEmiTk",
+       "recwvic5XpaNJciJ4"
+      ]
+     },
+     "airtable": {}
+    }
+   ]
+  },
+  {
+   "id": "tblo44yFrV8OkIXSN",
+   "name": "Transactions",
+   "primaryFieldId": "fldv9HPVShTZ05vSH",
+   "fields": [
+    {
+     "id": "fldv9HPVShTZ05vSH",
+     "name": "Transaction Name",
+     "type": "singleLineText",
+     "description": "A readable label, e.g. Youth Futures 2026 - Installment 1."
+    },
+    {
+     "id": "fldcFqXhOhfQLlNvU",
+     "name": "Amount",
+     "type": "number",
+     "description": "How much actually landed in this payment."
+    },
+    {
+     "id": "fldl0eoUGwQ0SSbvB",
+     "name": "Date Received",
+     "type": "date",
+     "description": "The day the money hit the bank, not the day it was promised. Only log payments you have actually received."
+    },
+    {
+     "id": "fldRmBQzfApnzEZcJ",
+     "name": "Payment Type",
+     "type": "singleSelect",
+     "description": "How the money arrives changes your cash flow completely. Reimbursement grants mean you spend first.",
+     "options": {
+      "choices": [
+       {
+        "id": "selcVbzvJpIvLMebN",
+        "name": "Single Payment",
+        "color": "green"
+       },
+       {
+        "id": "selfdxek8ik9fFN21",
+        "name": "Installment",
+        "color": "blue"
+       },
+       {
+        "id": "selIbqb7PlrueHCID",
+        "name": "Milestone",
+        "color": "purple"
+       },
+       {
+        "id": "sel8mmKIwIvln0HoK",
+        "name": "Reimbursement",
+        "color": "orange"
+       }
+      ]
+     }
+    },
+    {
+     "id": "fldIlK6s9u9ohl6Vx",
+     "name": "Grant Year",
+     "type": "multipleRecordLinks",
+     "description": "The award this payment belongs to.",
+     "options": {
+      "linkedTableId": "tbl12982MjqLldsci",
+      "prefersSingleRecordLink": true,
+      "inverseLinkFieldId": "fld9SE6BAbXq5T2f0"
+     }
+    }
+   ],
+   "records": [
+    {
+     "id": "reccwKDfFTIZtr60N",
+     "cells": {
+      "fldIlK6s9u9ohl6Vx": [
+       "recHKu8NTLQxdxEAu"
+      ],
+      "fldRmBQzfApnzEZcJ": "Installment",
+      "fldcFqXhOhfQLlNvU": 6000,
+      "fldl0eoUGwQ0SSbvB": "2025-01-15",
+      "fldv9HPVShTZ05vSH": "Paducah GIA 2025 - Installment 1"
+     },
+     "airtable": {}
+    },
+    {
+     "id": "rec6rKvZywOYIivKd",
+     "cells": {
+      "fldIlK6s9u9ohl6Vx": [
+       "recHKu8NTLQxdxEAu"
+      ],
+      "fldRmBQzfApnzEZcJ": "Installment",
+      "fldcFqXhOhfQLlNvU": 6000,
+      "fldl0eoUGwQ0SSbvB": "2025-05-15",
+      "fldv9HPVShTZ05vSH": "Paducah GIA 2025 - Installment 2"
+     },
+     "airtable": {}
+    },
+    {
+     "id": "recTlz5lVfQYwYfml",
+     "cells": {
+      "fldIlK6s9u9ohl6Vx": [
+       "rechbzUW6BMOIUUpy"
+      ],
+      "fldRmBQzfApnzEZcJ": "Installment",
+      "fldcFqXhOhfQLlNvU": 7500,
+      "fldl0eoUGwQ0SSbvB": "2025-12-10",
+      "fldv9HPVShTZ05vSH": "Paducah GIA 2026 - Installment 1"
+     },
+     "airtable": {}
+    },
+    {
+     "id": "recGfLgqq1hFNn6ER",
+     "cells": {
+      "fldIlK6s9u9ohl6Vx": [
+       "rechbzUW6BMOIUUpy"
+      ],
+      "fldRmBQzfApnzEZcJ": "Installment",
+      "fldcFqXhOhfQLlNvU": 3500,
+      "fldl0eoUGwQ0SSbvB": "2026-04-10",
+      "fldv9HPVShTZ05vSH": "Paducah GIA 2026 - Installment 2"
+     },
+     "airtable": {}
+    },
+    {
+     "id": "recivHzuhfqURaBPB",
+     "cells": {
+      "fldIlK6s9u9ohl6Vx": [
+       "recyTkmIep25sYenv"
+      ],
+      "fldRmBQzfApnzEZcJ": "Single Payment",
+      "fldcFqXhOhfQLlNvU": 5000,
+      "fldl0eoUGwQ0SSbvB": "2025-10-05",
+      "fldv9HPVShTZ05vSH": "Walmart LCG 2025 - Payment"
+     },
+     "airtable": {}
+    },
+    {
+     "id": "recfzcjdfa4e3dxAn",
+     "cells": {
+      "fldIlK6s9u9ohl6Vx": [
+       "recFQLXJgOZC3HK61"
+      ],
+      "fldRmBQzfApnzEZcJ": "Single Payment",
+      "fldcFqXhOhfQLlNvU": 3500,
+      "fldl0eoUGwQ0SSbvB": "2026-07-10",
+      "fldv9HPVShTZ05vSH": "Walmart LCG 2026 - Payment"
+     },
+     "airtable": {}
+    },
+    {
+     "id": "recehj6MvPIb3cAuk",
+     "cells": {
+      "fldIlK6s9u9ohl6Vx": [
+       "recwvic5XpaNJciJ4"
+      ],
+      "fldRmBQzfApnzEZcJ": "Milestone",
+      "fldcFqXhOhfQLlNvU": 7500,
+      "fldl0eoUGwQ0SSbvB": "2026-06-30",
+      "fldv9HPVShTZ05vSH": "AARP CC 2026 - Upfront Half"
+     },
+     "airtable": {}
+    },
+    {
+     "id": "recACT7eGJyK8mYHB",
+     "cells": {
+      "fldIlK6s9u9ohl6Vx": [
+       "recXhsgn6wPjTE435"
+      ],
+      "fldRmBQzfApnzEZcJ": "Single Payment",
+      "fldcFqXhOhfQLlNvU": 5000,
+      "fldl0eoUGwQ0SSbvB": "2026-06-30",
+      "fldv9HPVShTZ05vSH": "Home Depot CIG 2026 - Full Payment"
+     },
+     "airtable": {}
+    },
+    {
+     "id": "rec9e5M7Wgh1sEf5w",
+     "cells": {
+      "fldIlK6s9u9ohl6Vx": [
+       "recO8NboIvMnxtb7U"
+      ],
+      "fldRmBQzfApnzEZcJ": "Installment",
+      "fldcFqXhOhfQLlNvU": 7500,
+      "fldl0eoUGwQ0SSbvB": "2026-07-10",
+      "fldv9HPVShTZ05vSH": "CFGNH Core Support 2026 - Installment 1"
+     },
+     "airtable": {}
+    },
+    {
+     "id": "recVKpUXV5S01eWyK",
+     "cells": {
+      "fldIlK6s9u9ohl6Vx": [
+       "recX0bonmyA7vBapy"
+      ],
+      "fldRmBQzfApnzEZcJ": "Single Payment",
+      "fldcFqXhOhfQLlNvU": 10000,
+      "fldl0eoUGwQ0SSbvB": "2025-10-15",
+      "fldv9HPVShTZ05vSH": "NH Charitable 2025 - Full Payment"
+     },
+     "airtable": {}
+    },
+    {
+     "id": "recNev9xLD6UPSRPp",
+     "cells": {
+      "fldIlK6s9u9ohl6Vx": [
+       "recMKEU7kvsIbSiQQ"
+      ],
+      "fldRmBQzfApnzEZcJ": "Single Payment",
+      "fldcFqXhOhfQLlNvU": 8000,
+      "fldl0eoUGwQ0SSbvB": "2025-09-15",
+      "fldv9HPVShTZ05vSH": "Marin CG 2025 - Full Payment"
+     },
+     "airtable": {}
+    }
+   ]
+  },
+  {
+   "id": "tblx8RU3ZuPbtXnzl",
+   "name": "Reports",
+   "primaryFieldId": "fldtEddvIPVpjTZdJ",
+   "fields": [
+    {
+     "id": "fldtEddvIPVpjTZdJ",
+     "name": "Report Name",
+     "type": "singleLineText",
+     "description": "A readable label, e.g. Youth Futures 2026 - Interim Report."
+    },
+    {
+     "id": "fldO5VEuoFYVUUybF",
+     "name": "Report Type",
+     "type": "singleSelect",
+     "description": "Timing and content in one label. Interim vs Final is when it is due; Narrative vs Financial is what is in it. Most awards owe both kinds.",
+     "options": {
+      "choices": [
+       {
+        "id": "seliu0wdevXehoCyc",
+        "name": "Progress Update",
+        "color": "yellow"
+       },
+       {
+        "id": "selegyXTdsTcRgDq8",
+        "name": "Interim Narrative",
+        "color": "blue"
+       },
+       {
+        "id": "selZLfVp5uv7JMJG4",
+        "name": "Interim Financial",
+        "color": "cyan"
+       },
+       {
+        "id": "selAylfzWwKDOibgb",
+        "name": "Final Narrative",
+        "color": "teal"
+       },
+       {
+        "id": "selbEpaxYJV0HHYrz",
+        "name": "Final Financial",
+        "color": "blue"
+       }
+      ]
+     }
+    },
+    {
+     "id": "fld3wkpHJrPOeIwo6",
+     "name": "Due Date",
+     "type": "date",
+     "description": "The date that, when missed, does the most damage."
+    },
+    {
+     "id": "fldPOOpY6DVs1Ohs1",
+     "name": "Status",
+     "type": "singleSelect",
+     "description": "Where this report stands. Submitted means it is with the funder; Accepted means they confirmed it. Both count as done for your deadline views.",
+     "options": {
+      "choices": [
+       {
+        "id": "sel8NJa81YS15Pczv",
+        "name": "Not Started",
+        "color": "gray"
+       },
+       {
+        "id": "sel224mXDGXc0EdcA",
+        "name": "In Progress",
+        "color": "yellow"
+       },
+       {
+        "id": "sel0URjlYzxI65emY",
+        "name": "Submitted",
+        "color": "blue"
+       },
+       {
+        "id": "sel9RTb5dzoeHbEiC",
+        "name": "Accepted",
+        "color": "green"
+       }
+      ]
+     }
+    },
+    {
+     "id": "fldsqRFbr8dWlcFK5",
+     "name": "Submitted Date",
+     "type": "date",
+     "description": "The day you actually sent it. Blank until it goes. Your proof of compliance if a funder ever queries it."
+    },
+    {
+     "id": "fldCoqNXkAWNZAYwK",
+     "name": "Grant Year",
+     "type": "multipleRecordLinks",
+     "description": "The award this report obligation belongs to. One award can owe several reports.",
+     "options": {
+      "linkedTableId": "tbl12982MjqLldsci",
+      "prefersSingleRecordLink": true,
+      "inverseLinkFieldId": "fldvBEfwKwRx9A259"
+     }
+    },
+    {
+     "id": "fld4lFju0rab2nZ7Z",
+     "name": "Days Until Due",
+     "type": "formula",
+     "description": "Helper field. Filter and sort views on THIS, never on a raw TODAY() comparison. TODAY() calculates in GMT and only refreshes when the base loads, so putting it directly in a filter is the classic way deadline views quietly lie to you.",
+     "options": {
+      "formula": "IF({fld3wkpHJrPOeIwo6}, DATETIME_DIFF({fld3wkpHJrPOeIwo6}, TODAY(), 'days'))",
+      "result": {
+       "type": "number"
+      }
+     }
+    },
+    {
+     "id": "fldle5HHnIU673hO7",
+     "name": "Urgency",
+     "type": "formula",
+     "description": "Overdue, due soon, or on track. Calculated from Due Date and Status. Group or color a view by this and the room instantly sees what is on fire.",
+     "options": {
+      "formula": "IF(OR({fldPOOpY6DVs1Ohs1} = 'Submitted', {fldPOOpY6DVs1Ohs1} = 'Accepted'), '✅ Done', IF(NOT({fld3wkpHJrPOeIwo6}), '', IF({fld4lFju0rab2nZ7Z} < 0, '🔴 Overdue', IF({fld4lFju0rab2nZ7Z} <= 30, '🟡 Due Soon', '⚪️ Upcoming'))))",
+      "result": {
+       "type": "text"
+      }
+     }
+    },
+    {
+     "id": "fld9L5gzjys96f3Qp",
+     "name": "Is Open",
+     "type": "formula",
+     "description": "Helper. 1 if this report is still owed, 0 if it is done. Lets the Grant Years table roll up a true count of outstanding obligations.",
+     "options": {
+      "formula": "IF(OR({fldPOOpY6DVs1Ohs1} = 'Submitted', {fldPOOpY6DVs1Ohs1} = 'Accepted'), 0, 1)",
+      "result": {
+       "type": "number"
+      }
+     }
+    },
+    {
+     "id": "fld8LXBY09pGkW0LA",
+     "name": "Open Due Date",
+     "type": "formula",
+     "description": "Helper. The due date, but only while the report is still owed. Lets Grant Years roll up the NEXT genuinely open deadline instead of picking up dates already satisfied.",
+     "options": {
+      "formula": "IF(OR({fldPOOpY6DVs1Ohs1} = 'Submitted', {fldPOOpY6DVs1Ohs1} = 'Accepted'), BLANK(), {fld3wkpHJrPOeIwo6})",
+      "result": {
+       "type": "date"
+      }
+     }
+    },
+    {
+     "id": "fld7AP1AFLWcyRYzd",
+     "name": "Assignee",
+     "type": "singleSelect",
+     "description": "Who owes this report. This is the field that answers the question the whole session is built around: when a reporting deadline slips, who was it actually on?",
+     "options": {
+      "choices": [
+       {
+        "id": "selhFPaSNzUCD2lxk",
+        "name": "Dana Ruiz",
+        "color": "purple"
+       },
+       {
+        "id": "selJJs128aEverHhy",
+        "name": "Priya Raman",
+        "color": "cyan"
+       },
+       {
+        "id": "selhuyM0bNsusCTqf",
+        "name": "Tom Okafor",
+        "color": "orange"
+       },
+       {
+        "id": "selZX5o1G8OvSKQeh",
+        "name": "Staff member 4",
+        "color": "green"
+       }
+      ]
+     }
+    }
+   ],
+   "records": [
+    {
+     "id": "recgDocCGN1GH4KoZ",
+     "cells": {
+      "fld3wkpHJrPOeIwo6": "2025-04-01",
+      "fld7AP1AFLWcyRYzd": "Tom Okafor",
+      "fldCoqNXkAWNZAYwK": [
+       "recHKu8NTLQxdxEAu"
+      ],
+      "fldO5VEuoFYVUUybF": "Interim Narrative",
+      "fldPOOpY6DVs1Ohs1": "Accepted",
+      "fldsqRFbr8dWlcFK5": "2025-03-27",
+      "fldtEddvIPVpjTZdJ": "Paducah GIA 2025 - Interim Narrative"
+     },
+     "airtable": {
+      "fld9L5gzjys96f3Qp": 0,
+      "fld4lFju0rab2nZ7Z": -622,
+      "fldle5HHnIU673hO7": "✅ Done"
+     }
+    },
+    {
+     "id": "recbVYqqlHO8SULlM",
+     "cells": {
+      "fld3wkpHJrPOeIwo6": "2025-10-15",
+      "fld7AP1AFLWcyRYzd": "Tom Okafor",
+      "fldCoqNXkAWNZAYwK": [
+       "recHKu8NTLQxdxEAu"
+      ],
+      "fldO5VEuoFYVUUybF": "Final Narrative",
+      "fldPOOpY6DVs1Ohs1": "Accepted",
+      "fldsqRFbr8dWlcFK5": "2025-10-09",
+      "fldtEddvIPVpjTZdJ": "Paducah GIA 2025 - Final Narrative"
+     },
+     "airtable": {
+      "fld9L5gzjys96f3Qp": 0,
+      "fld4lFju0rab2nZ7Z": -425,
+      "fldle5HHnIU673hO7": "✅ Done"
+     }
+    },
+    {
+     "id": "recgjvqI27v8xg2GO",
+     "cells": {
+      "fld3wkpHJrPOeIwo6": "2026-04-01",
+      "fld7AP1AFLWcyRYzd": "Dana Ruiz",
+      "fldCoqNXkAWNZAYwK": [
+       "rechbzUW6BMOIUUpy"
+      ],
+      "fldO5VEuoFYVUUybF": "Interim Financial",
+      "fldPOOpY6DVs1Ohs1": "Accepted",
+      "fldsqRFbr8dWlcFK5": "2026-03-30",
+      "fldtEddvIPVpjTZdJ": "Paducah GIA 2026 - Interim Financial"
+     },
+     "airtable": {
+      "fld9L5gzjys96f3Qp": 0,
+      "fld4lFju0rab2nZ7Z": -257,
+      "fldle5HHnIU673hO7": "✅ Done"
+     }
+    },
+    {
+     "id": "recog0c8OwnfboBg2",
+     "cells": {
+      "fld3wkpHJrPOeIwo6": "2026-10-15",
+      "fld7AP1AFLWcyRYzd": "Dana Ruiz",
+      "fldCoqNXkAWNZAYwK": [
+       "rechbzUW6BMOIUUpy"
+      ],
+      "fldO5VEuoFYVUUybF": "Final Narrative",
+      "fldPOOpY6DVs1Ohs1": "Not Started",
+      "fldtEddvIPVpjTZdJ": "Paducah GIA 2026 - Final Narrative"
+     },
+     "airtable": {
+      "fld9L5gzjys96f3Qp": 1,
+      "fld8LXBY09pGkW0LA": "2026-10-15",
+      "fld4lFju0rab2nZ7Z": -60,
+      "fldle5HHnIU673hO7": "🔴 Overdue"
+     }
+    },
+    {
+     "id": "rec3Y8xiZv3JgZvgE",
+     "cells": {
+      "fld3wkpHJrPOeIwo6": "2026-01-31",
+      "fld7AP1AFLWcyRYzd": "Priya Raman",
+      "fldCoqNXkAWNZAYwK": [
+       "recyTkmIep25sYenv"
+      ],
+      "fldO5VEuoFYVUUybF": "Final Narrative",
+      "fldPOOpY6DVs1Ohs1": "Accepted",
+      "fldsqRFbr8dWlcFK5": "2026-01-20",
+      "fldtEddvIPVpjTZdJ": "Walmart LCG 2025 - Final Narrative"
+     },
+     "airtable": {
+      "fld9L5gzjys96f3Qp": 0,
+      "fld4lFju0rab2nZ7Z": -317,
+      "fldle5HHnIU673hO7": "✅ Done"
+     }
+    },
+    {
+     "id": "recPeSKAp7ISn3vhr",
+     "cells": {
+      "fld3wkpHJrPOeIwo6": "2027-01-31",
+      "fld7AP1AFLWcyRYzd": "Priya Raman",
+      "fldCoqNXkAWNZAYwK": [
+       "recFQLXJgOZC3HK61"
+      ],
+      "fldO5VEuoFYVUUybF": "Final Narrative",
+      "fldPOOpY6DVs1Ohs1": "Not Started",
+      "fldtEddvIPVpjTZdJ": "Walmart LCG 2026 - Final Narrative"
+     },
+     "airtable": {
+      "fld9L5gzjys96f3Qp": 1,
+      "fld8LXBY09pGkW0LA": "2027-01-31",
+      "fld4lFju0rab2nZ7Z": 48,
+      "fldle5HHnIU673hO7": "⚪️ Upcoming"
+     }
+    },
+    {
+     "id": "recb0aREJc9zFLPxc",
+     "cells": {
+      "fld3wkpHJrPOeIwo6": "2026-07-30",
+      "fld7AP1AFLWcyRYzd": "Staff member 4",
+      "fldCoqNXkAWNZAYwK": [
+       "recwvic5XpaNJciJ4"
+      ],
+      "fldO5VEuoFYVUUybF": "Progress Update",
+      "fldPOOpY6DVs1Ohs1": "In Progress",
+      "fldtEddvIPVpjTZdJ": "AARP CC 2026 - Progress Update"
+     },
+     "airtable": {
+      "fld9L5gzjys96f3Qp": 1,
+      "fld8LXBY09pGkW0LA": "2026-07-30",
+      "fld4lFju0rab2nZ7Z": -137,
+      "fldle5HHnIU673hO7": "🔴 Overdue"
+     }
+    },
+    {
+     "id": "recIE1DHJlJeXNFe8",
+     "cells": {
+      "fld3wkpHJrPOeIwo6": "2026-12-15",
+      "fld7AP1AFLWcyRYzd": "Priya Raman",
+      "fldCoqNXkAWNZAYwK": [
+       "recwvic5XpaNJciJ4"
+      ],
+      "fldO5VEuoFYVUUybF": "Final Narrative",
+      "fldPOOpY6DVs1Ohs1": "Not Started",
+      "fldtEddvIPVpjTZdJ": "AARP CC 2026 - Final Narrative"
+     },
+     "airtable": {
+      "fld9L5gzjys96f3Qp": 1,
+      "fld8LXBY09pGkW0LA": "2026-12-15",
+      "fld4lFju0rab2nZ7Z": 1,
+      "fldle5HHnIU673hO7": "🟡 Due Soon"
+     }
+    },
+    {
+     "id": "recCTSZpimrWJDl3D",
+     "cells": {
+      "fld3wkpHJrPOeIwo6": "2026-07-01",
+      "fld7AP1AFLWcyRYzd": "Dana Ruiz",
+      "fldCoqNXkAWNZAYwK": [
+       "rechbzUW6BMOIUUpy"
+      ],
+      "fldO5VEuoFYVUUybF": "Progress Update",
+      "fldPOOpY6DVs1Ohs1": "Not Started",
+      "fldtEddvIPVpjTZdJ": "Paducah GIA 2026 - Mid-Year Progress Update"
+     },
+     "airtable": {
+      "fld9L5gzjys96f3Qp": 1,
+      "fld8LXBY09pGkW0LA": "2026-07-01",
+      "fld4lFju0rab2nZ7Z": -166,
+      "fldle5HHnIU673hO7": "🔴 Overdue"
+     }
+    },
+    {
+     "id": "recQNOD0THVD7nuvs",
+     "cells": {
+      "fld3wkpHJrPOeIwo6": "2027-01-31",
+      "fld7AP1AFLWcyRYzd": "Tom Okafor",
+      "fldCoqNXkAWNZAYwK": [
+       "recXhsgn6wPjTE435"
+      ],
+      "fldO5VEuoFYVUUybF": "Final Narrative",
+      "fldPOOpY6DVs1Ohs1": "Not Started",
+      "fldtEddvIPVpjTZdJ": "Home Depot CIG 2026 - Final Narrative"
+     },
+     "airtable": {
+      "fld9L5gzjys96f3Qp": 1,
+      "fld8LXBY09pGkW0LA": "2027-01-31",
+      "fld4lFju0rab2nZ7Z": 48,
+      "fldle5HHnIU673hO7": "⚪️ Upcoming"
+     }
+    },
+    {
+     "id": "recbK0flh9rtWP3zv",
+     "cells": {
+      "fld3wkpHJrPOeIwo6": "2026-10-30",
+      "fld7AP1AFLWcyRYzd": "Priya Raman",
+      "fldCoqNXkAWNZAYwK": [
+       "recO8NboIvMnxtb7U"
+      ],
+      "fldO5VEuoFYVUUybF": "Progress Update",
+      "fldPOOpY6DVs1Ohs1": "Not Started",
+      "fldtEddvIPVpjTZdJ": "CFGNH Core Support 2026 - Progress Update"
+     },
+     "airtable": {
+      "fld9L5gzjys96f3Qp": 1,
+      "fld8LXBY09pGkW0LA": "2026-10-30",
+      "fld4lFju0rab2nZ7Z": -45,
+      "fldle5HHnIU673hO7": "🔴 Overdue"
+     }
+    },
+    {
+     "id": "recoJzvx8OsxiUmK1",
+     "cells": {
+      "fld3wkpHJrPOeIwo6": "2027-07-31",
+      "fld7AP1AFLWcyRYzd": "Priya Raman",
+      "fldCoqNXkAWNZAYwK": [
+       "recO8NboIvMnxtb7U"
+      ],
+      "fldO5VEuoFYVUUybF": "Final Narrative",
+      "fldPOOpY6DVs1Ohs1": "Not Started",
+      "fldtEddvIPVpjTZdJ": "CFGNH Core Support 2026 - Final Narrative"
+     },
+     "airtable": {
+      "fld9L5gzjys96f3Qp": 1,
+      "fld8LXBY09pGkW0LA": "2027-07-31",
+      "fld4lFju0rab2nZ7Z": 229,
+      "fldle5HHnIU673hO7": "⚪️ Upcoming"
+     }
+    },
+    {
+     "id": "rec8wqWri7eY24hav",
+     "cells": {
+      "fld3wkpHJrPOeIwo6": "2026-07-10",
+      "fld7AP1AFLWcyRYzd": "Priya Raman",
+      "fldCoqNXkAWNZAYwK": [
+       "recX0bonmyA7vBapy"
+      ],
+      "fldO5VEuoFYVUUybF": "Final Narrative",
+      "fldPOOpY6DVs1Ohs1": "Accepted",
+      "fldsqRFbr8dWlcFK5": "2026-07-10",
+      "fldtEddvIPVpjTZdJ": "NH Charitable 2025 - Final Narrative"
+     },
+     "airtable": {
+      "fld9L5gzjys96f3Qp": 0,
+      "fld4lFju0rab2nZ7Z": -157,
+      "fldle5HHnIU673hO7": "✅ Done"
+     }
+    },
+    {
+     "id": "reckmW9gXWHWMQOob",
+     "cells": {
+      "fld3wkpHJrPOeIwo6": "2026-07-15",
+      "fld7AP1AFLWcyRYzd": "Dana Ruiz",
+      "fldCoqNXkAWNZAYwK": [
+       "recMKEU7kvsIbSiQQ"
+      ],
+      "fldO5VEuoFYVUUybF": "Final Narrative",
+      "fldPOOpY6DVs1Ohs1": "Accepted",
+      "fldsqRFbr8dWlcFK5": "2026-07-15",
+      "fldtEddvIPVpjTZdJ": "Marin CG 2025 - Final Narrative"
+     },
+     "airtable": {
+      "fld9L5gzjys96f3Qp": 0,
+      "fld4lFju0rab2nZ7Z": -152,
+      "fldle5HHnIU673hO7": "✅ Done"
+     }
+    }
+   ]
+  },
+  {
+   "id": "tbl8ow9OYWyc5DmDy",
+   "name": "AI demo",
+   "primaryFieldId": "fld1AIHJNsGmWV99b",
+   "fields": [
+    {
+     "id": "fld1AIHJNsGmWV99b",
+     "name": "Name",
+     "type": "singleLineText"
+    },
+    {
+     "id": "fldsMQshsRwAoiliw",
+     "name": "Notes",
+     "type": "multilineText"
+    },
+    {
+     "id": "fldj5SoGPNtECespC",
+     "name": "Assignee",
+     "type": "singleCollaborator"
+    },
+    {
+     "id": "fldVvu7JP6PlsbEy3",
+     "name": "Status",
+     "type": "singleSelect",
+     "options": {
+      "choices": [
+       {
+        "id": "selS6TSkISIMWfbt1",
+        "name": "Todo",
+        "color": "red"
+       },
+       {
+        "id": "selisebSLkCqLh77G",
+        "name": "In progress",
+        "color": "yellow"
+       },
+       {
+        "id": "selW78ujyzjlkHrmz",
+        "name": "Done",
+        "color": "green"
+       }
+      ]
+     }
+    },
+    {
+     "id": "fldYBhKmw37dajfTK",
+     "name": "Attachments",
+     "type": "multipleAttachments"
+    },
+    {
+     "id": "fldQ17QfCRkgOM0Vb",
+     "name": "Attachment Summary",
+     "type": "aiText",
+     "description": "An AI generated summary of the Attachments field. Upload files to Attachments to generate a summary.",
+     "options": {
+      "prompt": "You are a professional document analyst specializing in summarizing content from various file types. Your task is to extract key points and provide a concise summary of the content found in the attached files. Ensure that the summary captures the main ideas and any important details without including unnecessary information.\n\nAnalyze the content of the attached files to identify the main themes and significant details. Summarize these points clearly and concisely, ensuring that the summary is informative and relevant to the document's purpose.\n\nFormat your response as plain text, keeping it concise and to the point. If you cannot summarize the content, output \"Unable to summarize the content.\" Example: \"The document discusses the impact of climate change on polar bears, highlighting the loss of habitat and food sources.\" (Real examples should be longer and more detailed.)\n\nFiles:\n{fldYBhKmw37dajfTK}"
+     }
+    }
+   ],
+   "records": []
+  }
+ ]
+}

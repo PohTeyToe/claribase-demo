@@ -1,0 +1,10 @@
+node_modules
+dist
+.vercel
+.env*
+*.png
+*.jpg
+*.webm
+screenshots
+notes.md
+NOTES.md

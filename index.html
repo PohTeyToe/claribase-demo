@@ -1,0 +1,167 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Preflight: a handoff check, run on Claribase's Grant Tracker</title>
+  <meta name="description" content="A handoff check for Airtable bases, run on Claribase's public Grant Tracker template. Built by Abdallah Safi." />
+  <meta name="robots" content="noindex" />
+  <meta property="og:title" content="Preflight: a handoff check, run on Claribase's Grant Tracker" />
+  <meta property="og:description" content="One word in the public template keeps a deadline from counting down. Flip a switch to fix it, then run the rest of the check." />
+  <meta name="theme-color" content="#00a2e8" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23fff'/%3E%3Crect width='32' height='11' rx='7' fill='%23F96D64'/%3E%3Crect y='6' width='32' height='5' fill='%23F96D64'/%3E%3Cpath d='M9 20l5 5 9-10' fill='none' stroke='%2306305A' stroke-width='3.4' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E" />
+</head>
+<body>
+  <header class="top">
+    <a class="brand" href="#top" aria-label="Preflight, top of page"><span class="brand-mark" aria-hidden="true"></span>Preflight</a>
+    <p class="top-by">Abdallah Safi</p>
+  </header>
+
+  <main id="top">
+    <!-- 1. The finding, working: a desk with a calendar, two folders and one switch -->
+    <section class="hero" id="hero" data-fixed="false">
+      <div class="hero-copy">
+        <h1 id="headline"></h1>
+        <p class="lede">Caught by a handoff check on your <a id="srcLink" target="_blank" rel="noopener">Grant Tracker template</a>. One switch fixes it.</p>
+      </div>
+
+      <div class="desk" id="desk">
+        <div class="cal" id="cal" aria-hidden="true">
+          <div class="cal-rings"><i></i><i></i></div>
+          <div class="cal-head" id="calMonth"></div>
+          <div class="cal-stack"><div class="cal-sheet" id="calSheet"><span class="cal-day"></span></div></div>
+        </div>
+
+        <div class="folders" id="folders"></div>
+
+        <div class="controls">
+        <div class="fixer">
+          <p class="fixer-label" id="fixerLabel">Countdown waits for stage</p>
+          <button class="switch" id="switch" type="button" role="switch" aria-checked="false" aria-labelledby="fixerLabel">
+            <span class="switch-opt" data-side="dead" id="deadWord"></span>
+            <span class="switch-opt" data-side="live" id="liveWord"></span>
+            <i class="switch-knob" aria-hidden="true"></i>
+            <i class="burst" id="burst" aria-hidden="true"></i>
+          </button>
+          <p class="fixer-state" id="fixerState" aria-live="polite"></p>
+        </div>
+
+        <div class="scrub">
+          <button class="play" id="play" type="button" aria-label="Play"></button>
+          <div class="track">
+            <div class="marks" id="marks" aria-hidden="true"></div>
+            <input id="day" type="range" min="0" step="1" aria-label="Pretend today is" />
+          </div>
+        </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. Their formula, editable, running on their rows -->
+    <section class="band" id="bench">
+      <div class="band-head">
+        <h2>Or type any formula</h2>
+        <p class="note">The template's formulas, live on its sample rows. <small id="benchScope"></small></p>
+      </div>
+      <div class="bench">
+        <div class="bench-edit">
+          <div class="picks" id="picks" role="tablist" aria-label="Formula to edit"></div>
+          <div class="editor">
+            <pre class="editor-ink" id="editorInk" aria-hidden="true"></pre>
+            <textarea id="formula" spellcheck="false" autocapitalize="off" autocomplete="off" aria-label="Airtable formula"></textarea>
+          </div>
+          <div class="lint" id="lint" aria-live="polite"></div>
+          <small class="proof" id="engineProof"></small>
+        </div>
+        <div class="bench-out">
+          <p class="bench-count" id="benchCount" aria-live="polite"></p>
+          <div class="lanes" id="tiles"></div>
+          <p class="readout" id="readout"></p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. A second check: the reminder rule from the write-up -->
+    <section class="band band-alt" id="reminder">
+      <div class="band-head">
+        <h2>The reminder gets one day</h2>
+        <p class="note">Your write-up's rule: due today, not submitted, email the assignee. Tap a day to take Airtable down.
+          <small>The automation is not in a share link. This plays the rule as <a href="https://claribase.com/grant-tracking-in-airtable-for-nonprofits/" target="_blank" rel="noopener">written</a>.</small></p>
+      </div>
+      <div class="post">
+        <div class="post-main">
+          <p class="post-report" id="postReport"></p>
+          <div class="days" id="days"></div>
+          <div class="rule" role="radiogroup" aria-label="Reminder rule" id="rule"></div>
+        </div>
+        <div class="post-out">
+          <p class="post-verdict" id="postVerdict" aria-live="polite"></p>
+          <p class="post-also" id="postAlso"></p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. The wider behaviour -->
+    <section class="band" id="rename">
+      <div class="band-head">
+        <h2>Rename an option, see what follows</h2>
+        <p class="note">A rename updates every record. Formula text keeps the old name. <small>Simulated on a copy, assuming Airtable's documented behaviour.</small></p>
+      </div>
+      <div class="rename">
+        <div class="rename-pick">
+          <div class="optrow" id="optStage"></div>
+          <div class="optrow" id="optStatus"></div>
+          <label class="newname">becomes <input id="newName" type="text" maxlength="24" autocomplete="off" spellcheck="false" aria-label="New option name" /></label>
+        </div>
+        <div class="rename-out">
+          <p class="rename-count" id="renameCount" aria-live="polite"></p>
+          <div class="slips" id="slips"></div>
+          <div class="hits" id="hits"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. The whole check, and the script -->
+    <section class="band band-alt" id="sheet">
+      <div class="band-head">
+        <h2>The whole handoff check</h2>
+        <p class="note"><span id="checkTotal"></span> checks. Green means every row it looked at was verified.</p>
+      </div>
+      <div class="sheet">
+        <div class="sheet-form">
+          <div class="tally" id="tally"></div>
+          <div class="stamprows" id="stampRows"></div>
+          <button class="btn btn-quiet" id="rerun" type="button">Stamp it again</button>
+        </div>
+        <div class="sheet-side">
+          <article class="finding" id="finding" aria-live="polite"></article>
+          <div class="take">
+            <div class="console" id="console" aria-live="polite"></div>
+            <div class="take-actions">
+              <button class="btn" id="copyScript" type="button">Copy the script</button>
+              <button class="btn btn-quiet" id="showScript" type="button" aria-expanded="false">Show the script</button>
+            </div>
+            <small>Untested inside Airtable: I have no account. Same code, run here.</small>
+            <div class="code" id="code" hidden></div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="foot">
+    <div class="foot-me">
+      <p class="foot-pitch">I'd run this before every build goes to a client.</p>
+      <p><b>Abdallah Safi</b>, an undergraduate Computer Engineering student at Toronto Metropolitan University who builds full-stack web apps and AI agent features.</p>
+      <p><small>Made independently from public material. Claribase didn't ask for this and isn't involved.</small></p>
+      <p class="foot-links"><a class="btn" href="https://github.com/PohTeyToe" target="_blank" rel="noopener">GitHub</a><a class="btn btn-quiet" href="https://abdallah-safi.vercel.app" target="_blank" rel="noopener">Portfolio</a></p>
+    </div>
+    <div class="foot-src">
+      <p id="promise"></p>
+      <p class="foot-links foot-sources" id="sources"></p>
+    </div>
+  </footer>
+
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>

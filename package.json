@@ -1,0 +1,19 @@
+{
+  "name": "preflight",
+  "version": "1.0.0",
+  "description": "Preflight: a handoff test for Airtable bases",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "test": "node test/engine.test.mjs"
+  },
+  "type": "module",
+  "devDependencies": {
+    "vite": "^8.4.3"
+  },
+  "dependencies": {
+    "@fontsource-variable/archivo": "^5.3.1"
+  },
+  "private": true
+}
