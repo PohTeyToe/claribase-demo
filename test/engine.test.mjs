@@ -77,6 +77,7 @@ for (const name of SUPPORTED) {
 assert.throws(() => run('IF(1)'), { message: 'IF() takes 2 or 3 arguments, and this one has 1.' });
 assert.throws(() => run('TODAY(1)'), { message: 'TODAY() takes no arguments, and this one has 1.' });
 assert.throws(() => run('SUM()'), { message: 'SUM() takes at least 1 argument, and this one has 0.' });
+assert.throws(() => run('ROUNDUP(-1.1)'), { message: 'ROUNDUP() takes 2 arguments, and this one has 1.' });
 assert.throws(() => run("MID('abc', 1)"), { message: 'MID() takes 3 arguments, and this one has 2.' });
 assert.throws(() => run("DATETIME_DIFF('2026-08-14')"), { message: 'DATETIME_DIFF() takes 2 or 3 arguments, and this one has 1.' });
 // The count is checked before any row runs, so a branch no row takes is still refused.

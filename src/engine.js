@@ -205,7 +205,7 @@ export const ARITY = {
   IS_BEFORE: [2, 2], IS_AFTER: [2, 2], IS_SAME: [2, 3],
   YEAR: [1, 1], MONTH: [1, 1], DAY: [1, 1], WEEKDAY: [1, 2], HOUR: [1, 1], MINUTE: [1, 1], SECOND: [1, 1],
   SUM: [1, ANY], AVERAGE: [1, ANY], COUNT: [1, ANY], COUNTA: [1, ANY], MIN: [1, ANY], MAX: [1, ANY],
-  ABS: [1, 1], ROUND: [1, 2], ROUNDUP: [1, 2], ROUNDDOWN: [1, 2], INT: [1, 1], VALUE: [1, 1],
+  ABS: [1, 1], ROUND: [2, 2], ROUNDUP: [2, 2], ROUNDDOWN: [2, 2], INT: [1, 1], VALUE: [1, 1],
   LEN: [1, 1], UPPER: [1, 1], LOWER: [1, 1], TRIM: [1, 1], LEFT: [1, 2], RIGHT: [1, 2], MID: [3, 3],
   CONCATENATE: [1, ANY], FIND: [2, 3], SUBSTITUTE: [3, 4],
 };

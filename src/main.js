@@ -484,8 +484,8 @@ const OFFSETS = [-2, -1, 0, 1, 2, 3, 4];
 const post = { down: new Set([0]), rule: 'today', at: -1, timer: null };
 const TRIGGER_DOC = 'https://support.airtable.com/articles/7369519794-airtable-automation-trigger-when-record-matches-conditions';
 const RULES = [
-  { id: 'today', label: 'Due today', note: 'as written' },
-  { id: 'scan', label: 'Daily scan: due, not reminded', note: 'ticks Reminded once emailed' },
+  { id: 'today', label: 'Due today', note: "the template's rule, as written" },
+  { id: 'scan', label: 'Daily scan: due, not reminded', note: 'my proposed fix, simulated; ticks Reminded once emailed' },
 ];
 $('postReport').innerHTML = `<b>${esc(base.primary(remReport))}</b>, due ${esc(fLong.format(remDue))} <small>next open sample report</small>`;
 const dayButtons = OFFSETS.map((o) => {
