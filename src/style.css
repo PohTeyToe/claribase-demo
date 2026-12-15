@@ -180,6 +180,7 @@ h1 {
 .folder.is-counting .counter-label::before { background: var(--green); box-shadow: 0 0 0 3px rgba(1, 158, 124, 0.25); animation: led 1.2s ease-in-out infinite; }
 @keyframes led { 50% { box-shadow: 0 0 0 7px rgba(1, 158, 124, 0); } }
 .counter-label { font-size: clamp(0.78rem, 1.2vw, 1.1rem); font-weight: 700; padding-bottom: 0.5em; }
+.counter-label:has(+ .passed:not([hidden])) { display: none; }
 .passed {
   position: absolute; right: 3%; top: 34%; translate: 0 -50%; rotate: -9deg; white-space: nowrap;
   font-weight: 800; font-stretch: 75%; font-size: clamp(0.86rem, 1.3vw, 1.3rem); letter-spacing: 0.03em;
@@ -426,6 +427,7 @@ h2 { font-weight: 800; font-stretch: 80%; font-size: clamp(1.7rem, 3.3vw, 2.9rem
 .console-line::before { content: ''; position: absolute; left: 2px; top: 0.5em; width: 9px; height: 9px; border-radius: 50%; background: #3fd6b2; }
 .console-line.is-bad { color: #ffb1ab; font-weight: 700; }
 .console-line.is-bad::before { background: var(--coral); }
+.code { min-width: 0; }
 .code pre { margin: 0; padding: 16px; border-radius: 14px; background: var(--ink); color: #e6f2fb; font: 500 0.8rem/1.6 var(--mono); overflow-x: auto; max-width: 100%; }
 
 /* ---------- footer ---------- */
